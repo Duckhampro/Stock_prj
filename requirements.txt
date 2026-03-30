@@ -1,0 +1,23 @@
+# ================================================================
+#  requirements.txt — giống môi trường bare metal cũ
+#  Cài vào Airflow container khi airflow-init chạy
+# ================================================================
+ 
+# Core (từ requirements.txt cũ)
+
+pandas
+numpy
+sqlalchemy
+pyarrow
+requests
+psycopg2-binary
+fastparquet
+duckdb
+python-dotenv
+ 
+# MinIO / S3 client
+boto3
+s3fs
+ 
+# PySpark (cùng version với bitnami/spark:3.5.1)
+pyspark==3.5.1
