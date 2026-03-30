@@ -1,9 +1,10 @@
-# 📈 My First Data Engineering Project — US Stock Market
+Dự án Kỹ thuật Dữ liệu đầu tiên của tôi — Thị trường Chứng khoán Mỹ
 
-> Hello Guys, Welcome to My First DE Project!  
-> In this project I will create an **extraction, storage and BI system** for stock data.  
-> The project will focus on the **US stock market** — I will expand to other markets later. I hope you will accompany me! 🚀
+Chào các bạn, chào mừng đến với dự án Kỹ thuật Dữ liệu đầu tiên của tôi!
 
+Trong dự án này, tôi sẽ tạo ra một hệ thống trích xuất, lưu trữ và phân tích kinh doanh (BI) cho dữ liệu chứng khoán.
+
+Dự án sẽ tập trung vào thị trường chứng khoán Mỹ — tôi sẽ mở rộng sang các thị trường khác sau này. Tôi hy vọng các bạn sẽ đồng hành cùng tôi!
 ---
 
 ## 📑 Table of Contents
@@ -64,9 +65,6 @@
 | `location` | Địa điểm trụ sở công ty |
 | `id` | Định danh duy nhất của công ty |
 
-**Kế hoạch tương lai:**
-- Cập nhật thuộc tính `isDelisted` khi có thay đổi
-- Thêm công ty mới khi được niêm yết trên sàn
 
 ---
 
@@ -262,22 +260,4 @@ Dữ liệu được lấy từ các tổ chức uy tín:
 | **Alpha Vantage** | Nhà cung cấp API hàng đầu cho dữ liệu cổ phiếu, FX và tiền điện tử |
 | **Polygon.io** | Cung cấp dữ liệu thị trường tài chính, hợp tác với Google, Microsoft, Goldman Sachs, Morgan Stanley |
 
----
 
-### III. ERD
-
-> Cấu trúc CSDL của **Data Staging** — nơi dữ liệu được extract vào trước khi xử lý và đưa vào Data Warehouse.
-
-*(Sơ đồ ERD sẽ được bổ sung tại đây)*
-
----
-
-### IV. Star Schema
-
-*(Sơ đồ Star Schema sẽ được bổ sung tại đây)*
-
----
-
-### V. ETL Architecture
-
-*(Sơ đồ kiến trúc ETL sẽ được bổ sung tại đây)*
