@@ -1,14 +1,20 @@
+
+# Credentials
+.env
+
 # Python
-venv/
 __pycache__/
 *.pyc
+api-venv/
 
 # Logs
 logs/
-*.log
+airflow/logs/
 
-# Env
-.env
+# Data files (nặng, không cần push)
+backend/data/
+elt/data/
+duckdb/
 
-# OS
-.DS_Store
+# DuckDB
+*.duckdb
