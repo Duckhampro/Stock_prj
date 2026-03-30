@@ -1,10 +1,7 @@
-Dự án Kỹ thuật Dữ liệu đầu tiên của tôi — Thị trường Chứng khoán Mỹ
-
-Chào các bạn, chào mừng đến với dự án Kỹ thuật Dữ liệu đầu tiên của tôi!
+Dự án DE — Thị trường Chứng khoán Mỹ
 
 Trong dự án này, tôi sẽ tạo ra một hệ thống trích xuất, lưu trữ và phân tích kinh doanh (BI) cho dữ liệu chứng khoán.
 
-Dự án sẽ tập trung vào thị trường chứng khoán Mỹ — tôi sẽ mở rộng sang các thị trường khác sau này. Tôi hy vọng các bạn sẽ đồng hành cùng tôi!
 ---
 
 ## 📑 Table of Contents
